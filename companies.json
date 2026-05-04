@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Pinecone",
+    "tier": "tier1",
+    "ats": "ashby",
+    "slug": "pinecone"
+  },
+  {
+    "name": "Modal",
+    "tier": "tier1",
+    "ats": "ashby",
+    "slug": "modal"
+  },
+  {
+    "name": "Baseten",
+    "tier": "tier1",
+    "ats": "ashby",
+    "slug": "baseten"
+  },
+  {
+    "name": "PostHog",
+    "tier": "tier2",
+    "ats": "ashby",
+    "slug": "posthog"
+  },
+  {
+    "name": "Sentry",
+    "tier": "tier2",
+    "ats": "ashby",
+    "slug": "sentry"
+  },
+  {
+    "name": "Datadog",
+    "tier": "tier2",
+    "ats": "greenhouse",
+    "slug": "datadog"
+  },
+  {
+    "name": "Khan Academy",
+    "tier": "tier3",
+    "ats": "greenhouse",
+    "slug": "khanacademy"
+  },
+  {
+    "name": "Duolingo",
+    "tier": "tier3",
+    "ats": "greenhouse",
+    "slug": "duolingo"
+  }
+]

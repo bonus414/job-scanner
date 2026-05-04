@@ -1,0 +1,7 @@
+.env
+state/seen_jobs.db
+state/seen_jobs.db-journal
+state/seen_jobs.db-wal
+state/seen_jobs.db-shm
+__pycache__/
+*.pyc
